@@ -49,6 +49,9 @@ Spotify-Lyric-Search/
 3. Run notebook/spotify_lyric_search.ipynb
 
 ---
+## 👨‍💻 Author
+**Subhajit Mondal**
+
 
 
 
